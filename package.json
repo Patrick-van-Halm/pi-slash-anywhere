@@ -1,0 +1,7 @@
+{
+  "name": "pi-slash-anywhere",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Pi extension for slash-command autocomplete anywhere in prompt editor",
+  "license": "MIT"
+}
